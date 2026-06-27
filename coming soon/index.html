@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priti-Lagnik Maha Mahotsav 2025 | Gossaigaon</title>
+
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Priti-Lagnik Maha Mahotsav">
+    <meta name="description" content="The Holy 138th Birth Anniversary Celebration of Yoga-Purushottam Parama Pramamaya Sree Sree Thakur Anukulchandra">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pritilagnikmahamahotsav.in">
+    <meta property="og:title" content="Priti-Lagnik Maha Mahotsav">
+    <meta property="og:description" content="The Holy 138th Birth Anniversary Celebration of Yoga-Purushottam Parama Pramamaya Sree Sree Thakur Anukulchandra">
+    <meta property="og:image" content="https://pritilagnikmahamahotsav.in/logo.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://pritilagnikmahamahotsav.in">
+    <meta name="twitter:title" content="Priti-Lagnik Maha Mahotsav">
+    <meta name="twitter:description" content="The Holy 138th Birth Anniversary Celebration of Yoga-Purushottam Parama Pramamaya Sree Sree Thakur Anukulchandra">
+    <meta name="twitter:image" content="https://pritilagnikmahamahotsav.in/logo.png">
+
+    <!-- Favicon / Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://pritilagnikmahamahotsav.in/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://pritilagnikmahamahotsav.in/favicon.png">
+    <link rel="shortcut icon" href="https://pritilagnikmahamahotsav.in/favicon.ico" type="image/x-icon">
+
+    <!-- Optional: Manifest for PWA / Mobile -->
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- Optional: Theme color for mobile browser -->
+    <meta name="theme-color" content="#ffffff">
+
+</head>
+<body>
+
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* Fullscreen video */
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* Dark overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: -1;
+}
+
+/* Content Animation */
+.container {
+    position: relative;
+    z-index: 2;
+    animation: fadeIn 2s forwards;
+    opacity: 0;
+}
+
+@keyframes fadeIn { to { opacity: 1; } }
+
+/* Logo */
+.logo {
+    max-width: 350px;
+    width: 70%;
+    animation: popIn 1.4s forwards;
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.4); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* MAIN TITLE */
+/* MAIN TITLE */
+h1 {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 15px 0 0 0;
+    text-transform: uppercase;
+    background: linear-gradient(45deg, #ffd68a, #ffb347, #ff9037, #ffcf74);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow:
+        0 0 12px rgba(255,185,100,0.6),
+        0 0 22px rgba(255,160,60,0.4);
+        
+    /* First fade-in, then heartbeat forever */
+    opacity: 0;
+    animation: fadeTitle 1.4s ease forwards,
+               heartbeat 1.8s ease-in-out 1.4s infinite;
+}
+
+/* Fade-in animation */
+@keyframes fadeTitle {
+    0% { transform: translateY(35px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Heartbeat effect */
+@keyframes heartbeat {
+    0%   { transform: scale(1); }
+    25%  { transform: scale(1.08); }
+    40%  { transform: scale(1); }
+    55%  { transform: scale(1.08); }
+    70%  { transform: scale(1); }
+    100% { transform: scale(1); }
+}
+
+
+@keyframes fadeTitle {
+    0% { transform: translateY(35px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+/* SUBTEXT */
+p {
+    font-size: 24px;
+    margin-top: 10px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #ffffffcc;
+    text-shadow: 0 0 8px rgba(255,255,255,0.5);
+    animation: fadeP 2s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeP { to { opacity: 1; } }
+
+/* --------------------------------------------------
+   RESPONSIVE STYLES
+-------------------------------------------------- */
+
+/* Tablets */
+@media (max-width: 992px) {
+    h1 {
+        font-size: 40px;
+        letter-spacing: 1.5px;
+    }
+    p {
+        font-size: 20px;
+        letter-spacing: 2px;
+    }
+    .logo {
+        max-width: 280px;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+    body {
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .logo {
+        max-width: 200px;
+    }
+
+    h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+        line-height: 1.3;
+    }
+
+    p {
+        font-size: 16px;
+        letter-spacing: 1.5px;
+    }
+}
+
+/* Very Small Mobile (Compact Phones) */
+@media (max-width: 400px) {
+    h1 {
+        font-size: 24px;
+    }
+    p {
+        font-size: 14px;
+    }
+    .logo {
+        max-width: 170px;
+    }
+}
+
+</style>
+
+<body>
+
+<!-- Background Video -->
+<video autoplay muted loop playsinline preload="auto" id="bg-video">
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+
+<div class="overlay"></div>
+
+<div class="container">
+    <img src="logo2.png" alt="Logo" class="logo">
+    <h1>PRITI-LAGNIK MAHA MAHOTSAV 2025</h1>
+    <p>Coming Soon</p>
+</div>
+
+</body>
+</html>
